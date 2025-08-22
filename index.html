@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chat Messenger using Sockets (Java)</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header>
+  <h1>Chat Messenger using Sockets (Java)</h1>
+  <p>Real-time Communication with Client-Server Model</p>
+</header>
+
+<nav>
+  <a href="#home">Home</a>
+  <a href="#features">Features</a>
+  <a href="#code">Code</a>
+  <a href="#download">Download</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section id="home">
+  <h2>Welcome</h2>
+  <p>
+    This is a simple <b>Chat Messenger Application</b> built using Java sockets.
+    It demonstrates real-time client-server communication where multiple users can chat together.
+  </p>
+  <img src="assets/chat.png" alt="Chat Illustration" class="hero-img">
+</section>
+
+<section id="features">
+  <h2>Features</h2>
+  <ul>
+    <li>Client-Server architecture</li>
+    <li>Real-time text communication</li>
+    <li>Multi-client support using threads</li>
+    <li>Simple Java implementation with sockets</li>
+  </ul>
+</section>
+
+<section id="code">
+  <h2>Java Code (Server)</h2>
+  <pre>
+import java.io.*;
+import java.net.*;
+
+public class ChatServer {
+    public static void main(String[] args) throws IOException {
+        ServerSocket serverSocket = new ServerSocket(1234);
+        System.out.println("Server started. Waiting for client...");
+        Socket socket = serverSocket.accept();
+        System.out.println("Client connected!");
+    }
+}
+  </pre>
+
+  <h2>Java Code (Client)</h2>
+  <pre>
+import java.io.*;
+import java.net.*;
+
+public class ChatClient {
+    public static void main(String[] args) throws IOException {
+        Socket socket = new Socket("localhost", 1234);
+        System.out.println("Connected to Server!");
+    }
+}
+  </pre>
+</section>
+
+<section id="download">
+  <h2>Download</h2>
+  <p>You can download the presentation file below:</p>
+  <a href="Chat_Messenger_Java_Sockets.pptx" download>
+    <button class="download-btn">📥 Download PPTX</button>
+  </a>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>Email: <a href="mailto:thanishka.v27@gmail.com">thanishka.v27@gmail.com</a></p>
+  <p>Business: <b>Tiyora</b></p>
+</section>
+
+<footer>
+  <p>© 2025 Chat Messenger Project | Built in Java</p>
+</footer>
+
+</body>
+</html>
